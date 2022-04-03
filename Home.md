@@ -9,7 +9,7 @@ The first step I decided on to create this map was how to create an even but fas
 
 
 ## 2d Maps
-The player starts in a 2 story house. A small placeholder was set up for the lower floor due to difficulty with Opacity. Placeholders for ammo are set up around the train sequence in the situation that it cant respawn relative to the trains location. The stairs are cliffsides or pathways where the grunts rush/are already there and ready to fire at the player unless they do it first. The final area is a boss arena with pillars that can be used as cover against the Death Knights fireballs or for strafing reasons and be able to fire more.
+The player starts in a 2 story house. A small placeholder was set up for the lower floor due to difficulty with Opacity. Placeholders for ammo are set up around the train sequence in the situation that it cant respawn relative to the trains location. The stairs are cliffsides or pathways where the grunts rush/are already there and ready to fire at the player unless they do it first. The final area is a boss arena with pillars that can be used as cover against the Death Knights fireballs or for strafing reasons and be able to fire more. The last angled stone block is a small underground path with the final pre-boss fight resources. The arena itself is also underground which is the reason why there are pillars in the first place. A stair case will rise up after the boss is death, leading to the end of the level.
 
 ![RoadToSanctuary](https://user-images.githubusercontent.com/92768014/161439773-3b53717e-84f7-4fd8-beee-a590e69276d7.jpg)
 
