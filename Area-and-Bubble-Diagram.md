@@ -1,29 +1,29 @@
-# 1. Ruined House (upper)
+## 1. Ruined House (upper)
 
-## Narrative 
+### Narrative 
 
-## Gameplay
+### Gameplay
 
-# 2. Ruined House (lower)
+## 2. Ruined House (lower)
 
-## Narrative 
+### Narrative 
 
-## Gameplay
+### Gameplay
 
-# 3. The Cart
+## 3. The Cart
 
-## Narrative 
+### Narrative 
 
-## Gameplay
+### Gameplay
 
-# 4. Underground Tunnel
+## 4. Underground Tunnel
 
-## Narrative 
+### Narrative 
 
-## Gameplay
+### Gameplay
 
-# 5. Ruined Arena
+## 5. Ruined Arena
 
-## Narrative 
+### Narrative 
 
-## Gameplay
+### Gameplay
