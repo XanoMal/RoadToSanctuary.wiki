@@ -19,7 +19,7 @@ A siren plays, akin to an evacuation signal. If more detailed sounds were able t
 
 The player will find a Nail gun at the entrance of the house. 
 
-## 3. The Cart
+## 3. The Train Sequence
 ### Narrative 
 The player goes on the train that will lead them to safety but it just leads the grunts to take up positions to kill anyone on the train so there are no survivors. The train has to go around the cities cliffside area and the player finds out that the other parts of the city are also being attacked. The grunts come forward and try to kill whoever is on the train. There is a small pitstop for ammo, health and transition to the new train. Corpses around the player rise up, the former residents of the city who also tried to escape but failed laid there.
 
