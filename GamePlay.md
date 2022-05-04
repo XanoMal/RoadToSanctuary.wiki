@@ -12,7 +12,8 @@ The first grunt and the door they are connected to. A message should popup when 
 ![Screenshot (175)](https://user-images.githubusercontent.com/92768014/166612264-48fa63db-b9e3-4c95-8cc3-23298b28906a.png)
 This is the grenade launcher that opens up the next door. This is also the beginning of the uncontrollable acid area. it covers most of the room and I cant control it.
 ![Screenshot (176)](https://user-images.githubusercontent.com/92768014/166612269-5ab354ea-b8b4-4de6-ac22-37490d86554e.png)
+The before mentioned ogre and zombies. They open up the wall behind them to the shambler in the next image. There is also one rocket launcher ammo in this room but it may not be quite visible in this image. 
 
 ![Screenshot (177)](https://user-images.githubusercontent.com/92768014/166612271-116dc820-1160-4445-a773-8ea1dad75581.png)
-
+This is the final room that holds the boss, shambler. its fairly empty right now so it needs to be populated with more environemental elements or resources. The purple block in the back should be the exit gate of the level but its invisible during actual gameplay. It would need to be sealed off anyways.
 
