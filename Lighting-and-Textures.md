@@ -1,0 +1,3 @@
+# Thought Process
+now throughout the development, I hadn't actually thought of an absolute theme for the level. There was also the incomplete first version of the map that went to the scrapheap.
+I decided to take a more 'comedic' approach, where the demons or monsters are actually quite civilized and know interior decorating. So i made the entire house and the underground dungeon primarily out of wood or checkered tile sets. There is also some stone walls to add some diversity into just using wood.
