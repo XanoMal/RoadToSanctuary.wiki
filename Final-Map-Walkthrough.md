@@ -1,0 +1,1 @@
+The map is now complete and released. whomever reads this can find the version release in the bottom right of the Code page (which is the first of the github tabs
